@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Form</title>
+    <link rel="stylesheet" href="PRODUCTFORMPAGE.css">
+</head>
+<body>
+    <div class="language-switch">
+    <select onchange="setLanguage(this.value)">
+        <option value="en">English</option>
+        <option value="hi">हिंदी</option>
+        </div>
+    </select>
+</div>
+   
+
+<div class="form-container">
+    <h2 id="title">PRODUCT FORM PAGE</h2>
+
+    <form id="productForm">
+        
+        <label id="labelName">Product Name</label>
+        <input type="text" id="name" required>
+
+        <label id="labelPrice">Price</label>
+        <input type="number" id="price" required>
+
+        <label id="labelCategory">Category</label>
+        <select id="category">
+            <option>Boys</option>
+            <option>Girls</option>
+            <option>Kids</option>
+        </select>
+
+        <label id="labelImage">Upload Image</label>
+        <input type="file" id="image" accept="image/*">
+
+        <img id="preview" src="" alt="Preview">
+
+
+
+<label id="labelQuantity">Quantity</label>
+<input type="number" id="quantity" min="1" required>
+
+
+<label id="labelStatus">Status</label>
+<select id="status">
+    <option value="">Select Status</option>
+    <option>Active</option>
+    <option>Inactive</option>
+</select>
+
+        <button type="submit" id="submitBtn">Submit</button>
+    </form>
+</div>
+
+<script src="PRODUCTFORMPAGE.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #160458, #da95d0);
+}
+
+.language-switch {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    
+}
+
+ 
+.form-container {
+    width: 500px;
+    margin: 80px auto;
+    background: rgb(247, 211, 211);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+}
+
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #3585ee;
+    color: rgb(241, 226, 226);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#preview {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-top: 10px;
+    display: none;
+}

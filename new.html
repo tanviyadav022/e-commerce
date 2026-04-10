@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Listing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Product Listing</h2>
+
+<input type="text" id="searchInput" placeholder="Search product..." />
+
+<table id="productTable">
+  <thead>
+    <tr>
+      <th>Image</th>
+      <th onclick="sortTable(1)">Product Name</th>
+      <th onclick="sortTable(2)">Field</th>
+      <th onclick="sortTable(3)">Price</th>
+      <th onclick="sortTable(4)">Quantity</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td><img src="helen keller.webp" width="80"></td>
+      <td>Helen Keller</td>
+      <td>Book</td>
+      <td>2000</td>
+      <td>12</td>
+      <td>
+        <a href="product form page.html">ADD</a>
+        <a href="#">VIEW</a>
+        <a href="#">UPDATE</a>
+        <button class="delete-btn">DELETE</button>
+      </td>
+    </tr>
+
+    <tr>
+      <td><img src="harr1.jpg" width="80"></td>
+      <td>Harry Potter</td>
+      <td>Book</td>
+      <td>2000</td>
+      <td>6</td>
+      <td>
+        <a href="product form page.html">ADD</a>
+        <a href="#">VIEW</a>
+        <a href="#">UPDATE</a>
+        <button class="delete-btn">DELETE</button>
+      </td>
+    </tr>
+
+    <tr>
+      <td><img src="tshirt.webp" width="80"></td>
+      <td>T-Shirt</td>
+      <td>Clothing</td>
+      <td>599</td>
+      <td>6</td>
+      <td>
+        <a href="product form page.html">ADD</a>
+        <a href="#">VIEW</a>
+        <a href="#">UPDATE</a>
+        <button class="delete-btn">DELETE</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<script src="first.js"></script>
+</body>
+</html>

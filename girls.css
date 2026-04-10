@@ -1,0 +1,190 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #d6c3ce;
+}
+
+.girls-section {
+    padding: 20px;
+}
+
+.banner {
+    background: linear-gradient(to right, rgb(216, 114, 202), rgb(175, 11, 197));
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 10px;
+}
+
+.title {
+    margin: 30px 0 10px;
+}
+
+
+.categories {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    border: #df3a94;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    border:2px solid #a52373;
+}
+
+.card:hover {
+    background: rgb(189, 30, 104);
+    color: white;
+}
+
+.products {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.product {
+    background: rgb(203, 231, 240);
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.offers {
+    display: flex;
+    gap: 10px;
+}
+
+.offer-card {
+    flex:1;
+    background: rgb(212, 130, 192);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.offer-card:hover {
+    background: rgb(221, 61, 141);
+}
+
+.carousel2 {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+
+.slides2 {
+    display: flex;
+    width: 400%;
+    animation: slide2 20s infinite;
+}
+
+.slides2 img {
+    width: 100%;
+    height: 200px;
+}
+
+@keyframes slide2 {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(-100%); }
+    100% { transform: translateX(0); }
+}
+
+.title2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #df3a94;
+    text-align: center;
+    letter-spacing: 3px;
+    
+    animation: flicker 1.5s infinite;
+}
+
+/* Flicker Animation */
+@keyframes flicker {
+    0%   { opacity: 1; text-shadow: 0 0 5px rgb(68, 0, 255), 0 0 10px red; }
+    20%  { opacity: 0.5; text-shadow: none; }
+    40%  { opacity: 1; text-shadow: 0 0 10px orange, 0 0 20px red; }
+    60%  { opacity: 0.6; text-shadow: none; }
+    80%  { opacity: 1; text-shadow: 0 0 15px rgb(80, 170, 166), 0 0 25px orange; }
+    100% { opacity: 1; text-shadow: 0 0 5px rgb(91, 212, 152), 0 0 10px red; }
+}
+
+
+.product {
+    width: 250px;
+    overflow: hidden;
+}
+
+.product {
+    overflow: hidden; /* IMPORTANT */
+}
+
+.product img {
+    width: 100%;
+    transition: transform 0.4s ease;
+}
+
+/* Zoom when cursor comes */
+.product:hover img {
+    transform: scale(1.2);
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.video-carousel {
+    width: 100%;
+    height: 350px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    position: relative;
+}
+
+.video-slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    animation: slideVideo 12s infinite;
+}
+
+.video-slide {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+/* Video */
+.video-slide video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slideVideo {
+    0%   { transform: translateX(0%); }
+    33%  { transform: translateX(-100%); }
+    66%  { transform: translateX(-200%); }
+    100% { transform: translateX(0%); }
+}
